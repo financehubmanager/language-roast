@@ -1,6 +1,7 @@
 """One-Line Language Roast — make.fun bounty entry (program/v1).
 
-Writes one line of text roasting a programming language to /output/entry.txt.
+Writes one line (120 characters) roasting a programming language to
+/output/entry.txt.
 
 The text is a fixed constant, written deterministically: no network,
 no clock, no randomness, no environment input. The same bytes come out
